@@ -1,24 +1,44 @@
-# Hi, I'm Ajay Maan 👋
+<div align="center">
+  <img src="./banner.svg" alt="Ajay Maan - AI Engineer" width="100%" />
+</div>
 
-**AI Engineer & Systems Builder** focused on **autonomous multi-agent pipelines, grounded LLM evaluation, and end-to-end AI products.**
+<br/>
 
-I build AI systems where reliability matters—combining deterministic verification, blind LLM-as-a-judge gates, multi-provider inference (Gemini, Groq, Cerebras, local Ollama), and production-grade data/web infrastructure.
+<div align="center">
+  <strong>Building reliable, end-to-end AI systems</strong> — deterministic verification, blind LLM-as-a-judge gates, multi-provider inference (Gemini, Groq, Cerebras, Ollama), and production data pipelines.
+</div>
+
+<br/>
+
+### ⚡ Featured AI & Systems Projects
+
+| Project | Focus | Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **[JobRadar](https://github.com/AjayMaan1/JobRadar)** | Autonomous AI Career Suite | 98+ job sources, preference scoring, grounded AI resume rewriting (zero-hallucination), Chrome 1-click autofill | `TypeScript` `Monorepo` `Ollama` `Gemini` |
+| **[gitaIRL](https://github.com/AjayMaan1/gitaIRL)** | Multi-Agent Verification Pipeline | 12-stage autonomous pipeline with source-entailment lint, blind Fidelity Judge & Red Team veto, cryptographic QA certs | `Python` `LLM-as-a-Judge` `Remotion` `FFmpeg` |
+| **[TradeAlpha](https://github.com/AjayMaan1/TradeAlpha)** | High-Integrity Market Data Engine | Rate-limited NSE/BSE/MCX ingestion, session-grid validation, SHA-256 Parquet snapshots, TradingView charts | `Python` `DuckDB` `Parquet` `Rust` |
 
 ---
 
-### 🚀 Featured AI & Engineering Projects
+### 🛠️ Core Stack
 
-- **[JobRadar](https://github.com/AjayMaan1/JobRadar)** — *Autonomous AI Career Suite & Job Search Cockpit* (`TypeScript`, `Monorepo`, `Gemini / Groq / Cerebras / Ollama`)
-  - Aggregates 98+ job sources with preference scoring, grounded AI resume rewriting (no hallucinations), ATS scoring, and a Chrome extension for 1-click application autofill.
-- **[gitaIRL](https://github.com/AjayMaan1/gitaIRL)** — *Autonomous Multi-Agent Content & Verification Pipeline* (`Python`, `LLM-as-a-Judge`, `Remotion`, `FFmpeg`)
-  - 12-stage automated pipeline featuring deterministic lint/source-entailment checks, blind Fidelity Judge & Red Team veto gates, pairwise ranking, and cryptographic QA certificates before rendering.
-- **[TradeAlpha](https://github.com/AjayMaan1/TradeAlpha)** — *High-Integrity Market Data Engine* (`Python`, `DuckDB`, `Parquet`, `Rust`)
-  - Fault-tolerant ingestion for Indian markets (NSE/BSE/MCX) with session-grid validation, SHA-256 immutable Parquet dataset snapshots, and live TradingView charting.
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=for-the-badge&logo=rust&logoColor=FFFFFF)
+![DuckDB](https://img.shields.io/badge/DuckDB-0D1117?style=for-the-badge&logo=duckdb&logoColor=FFF000)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Google Gemini](https://img.shields.io/badge/Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![Ollama](https://img.shields.io/badge/Ollama-0D1117?style=for-the-badge&logo=ollama&logoColor=FFFFFF)
+
+</div>
 
 ---
 
-### 🛠️ Tech Stack
+### 📊 GitHub Activity
 
-- **AI / LLMs:** Multi-Agent Workflows, Grounded Generation, LLM-as-a-Judge / Eval Harnesses, Prompt & Retrieval Pipelines, Gemini, Groq, Cerebras, Ollama (Local LLMs)
-- **Languages:** Python, TypeScript, SQL, Rust
-- **Data & Infra:** DuckDB, Parquet, SQLite, Docker, Turborepo, pnpm, Vitest, Pytest, FFmpeg
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AjayMaan1&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=30363D&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="AjayMaan1 GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AjayMaan1&layout=compact&bg_color=0D1117&border_color=30363D&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
+</div>
