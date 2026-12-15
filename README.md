@@ -45,6 +45,6 @@ Fault-tolerant financial data engine for Indian markets (NSE/BSE/MCX) featuring 
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AjayMaan1&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&border_color=1F242C&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="AjayMaan1 GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AjayMaan1&show_icons=true&count_private=true&bg_color=000000&border_color=1F242C&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="AjayMaan1 GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AjayMaan1&layout=compact&bg_color=000000&border_color=1F242C&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
 </div>
